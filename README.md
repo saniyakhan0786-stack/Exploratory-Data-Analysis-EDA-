@@ -40,7 +40,7 @@ This project focuses on Exploratory Data Analysis (EDA) using Python. The object
 - Meaningful conclusions based on data.
 
 ## Project Status
-In Progress
+complete 
 
 ## Author
-Data Science Internship Project – CodeOrbit
+Saniya Khan 
