@@ -1,0 +1,20 @@
+
+This project focused on Exploratory Data Analysis (EDA) of student performance using Python.
+
+The Student Performance dataset was analysed using Pandas, NumPy, Matplotlib and Seaborn. Different statistical techniques and data visualization methods were used to understand students' academic performance.
+
+The analysis included:
+
+- Exploring and understanding the dataset.
+- Checking missing values and duplicate records.
+- Calculating descriptive statistics such as mean, median, maximum and minimum.
+- Studying the distribution of final grades.
+- Analysing the relationship between study time and final grades.
+- Identifying correlations between numerical variables.
+- Comparing average grades across three examination periods.
+
+The visualizations helped in understanding patterns and relationships within the dataset.
+
+Overall, this project provided practical experience in data analysis, statistical interpretation and visualization using Python. It also improved understanding of how data can be used to identify meaningful insights and support better decision-making.
+
+Future Scope: Further analysis can be performed using additional factors such as attendance, family background and study habits to understand student performance more deeply.
