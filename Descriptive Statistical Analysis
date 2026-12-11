@@ -1,0 +1,54 @@
+# 1. Average marks
+print("Average Marks:")
+print(df[['G1', 'G2', 'G3']].mean())
+
+# 2. Highest marks
+print("\nHighest Marks:")
+print(df[['G1', 'G2', 'G3']].max())
+
+# 3. Lowest marks
+print("\nLowest Marks:")
+print(df[['G1', 'G2', 'G3']].min())
+
+# 4. Median marks
+print("\nMedian Marks:")
+print(df[['G1', 'G2', 'G3']].median())
+
+# 5. Complete statistical summary
+print("\nStatistical Summary:")
+print(df[['G1', 'G2', 'G3']].describe())
+
+Average Marks:
+G1    10.908861
+G2    10.713924
+G3    10.415190
+dtype: float64
+
+Highest Marks:
+G1    19
+G2    19
+G3    20
+dtype: int64
+
+Lowest Marks:
+G1    3
+G2    0
+G3    0
+dtype: int64
+
+Median Marks:
+G1    11.0
+G2    11.0
+G3    11.0
+dtype: float64
+
+Statistical Summary:
+               G1          G2          G3
+count  395.000000  395.000000  395.000000
+mean    10.908861   10.713924   10.415190
+std      3.319195    3.761505    4.581443
+min      3.000000    0.000000    0.000000
+25%      8.000000    9.000000    8.000000
+50%     11.000000   11.000000   11.000000
+75%     13.000000   13.000000   14.000000
+max     19.000000   19.000000   20.000000
